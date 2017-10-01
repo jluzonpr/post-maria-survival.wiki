@@ -1,0 +1,1 @@
+This wiki is meant to house small guides with quality of life improvement suggestions after hurricane Maria swept Puerto Rico.
