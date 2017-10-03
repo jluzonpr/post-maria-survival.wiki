@@ -11,6 +11,7 @@ A solar setup is very simple and has 4 basic parts:
 3. Battery Bank - 12v batteries to store the charge in for when the sun isn’t shining. More batteries means more charge storage.
 4. Power Source (Power Inverter or Car Charger) - This is how we will consume the solar power. The power inverter will allow us to run 110V AC devices (regular things you plug on the wall).
 
+**NOTE: The version of this kit "Sold and Shipped by Amazon" is sold it. Current versions available in the store do not ship to Puerto Rico and are $100 more expensive. :(**
 For the solar panel and charge controller we will use a [Renogy bundled 400W kit.]( https://smile.amazon.com/gp/product/B06X1FV5N2/ref=as_li_ss_tl?smid=ATVPDKIKX0DER&psc=1&linkCode=ll1&tag=solartechguid-20&linkId=28da8192c0aa8a4349a292b58a72fb3a)
 This kit includes:
 1. 4 x 100 Watt Solar Panel
