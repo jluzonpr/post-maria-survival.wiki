@@ -6,3 +6,5 @@ An useful solution I found is to use [a hand pump such as this one](https://smil
 
 **NOTE: Micron Filters do not filter out chemicals. Some of the Micron Filters like the Lifestraw don't filter out viruses but in disaster areas that is rarely an issue. If you are concerned about any of these things there are other alternatives.**
 
+I am currently researching ways to use an effective electric pump that can filter large amounts of water in an acceptable amount of time. I am also testing different filters for their effectiveness and will update the Wiki as findings occur.
+
